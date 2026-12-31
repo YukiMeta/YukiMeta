@@ -1,3 +1,5 @@
+<a href="https://www.yukipeng.com"><img src="assets/banner.jpg" alt="Yuki Peng — Product Manager, Agents &amp; Solutions | yukipeng.com" width="100%"></a>
+
 ### Hi, I'm Yuki Peng
 
 **Product Manager, Agents & Solutions**  
