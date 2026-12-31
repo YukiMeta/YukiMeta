@@ -1,6 +1,6 @@
 ### Hi, I'm Yuki Peng
 
-Product Manager, Agent & FDE working on video foundation models, creative tools, and AI agent workflows.  
+Product Manager, Agents & Solutions — building creative tools, AI agent workflows, and forward-deployed platforms for video generation.  
 Previously Imaging AI & CEO Office at OPPO, and Bain & Company · Peking University.
 
 ---
